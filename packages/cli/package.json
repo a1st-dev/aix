@@ -73,7 +73,7 @@
    "devDependencies": {
       "@oclif/test": "5.0.3",
       "@types/react": "19.3.3",
-      "oclif": "6.0.15",
+      "oclif": "6.0.19",
       "tsx": "4.23.15"
    },
    "oclif": {
