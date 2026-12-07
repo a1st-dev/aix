@@ -43,7 +43,7 @@
    },
    "dependencies": {
       "@a1st/aix-schema": "*",
-      "@decimalturn/toml-patch": "3.3.4",
+      "@decimalturn/toml-patch": "3.3.5",
       "confbox": "0.3.2",
       "detect-indent": "7.0.2",
       "giget": "3.3.1",
